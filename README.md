@@ -9,7 +9,7 @@ HTML5 shmup built with **Phaser 3 + TypeScript + Vite**, packaged for **Android*
 with **Capacitor** and deployable as a **PWA** on GitHub Pages.
 
 - **Package ID:** `io.github.estimprog.ironsquadron88`
-- **Developer:** Estimprog · <https://github.io>
+- **Developer:** Estimprog · <https://github.com/estimprog-del>
 - **Platforms:** Web (desktop/mobile), Android (Capacitor)
 - **Languages:** Español (default) / English
 - **Price:** Free · no ads · no in-app purchases · no data collection

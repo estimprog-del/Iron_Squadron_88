@@ -53,6 +53,7 @@ const ES = {
   bossDown: '¡JEFE DERRIBADO!',
   waveCleared: 'OLEADA SUPERADA',
   copyright: '© 2026 ESTIMPROG · HECHO CON PHASER 3',
+  visits: 'VISITAS',
   privacySummary:
     'Iron Squadron 88 no recopila, almacena ni comparte datos personales. No hay cuentas, anuncios, analítica ni SDK de terceros. El juego solo guarda tus récords, idioma y preferencias de sonido en el almacenamiento local del dispositivo.',
   termsSummary:
@@ -60,7 +61,7 @@ const ES = {
   creditsBody:
     'Desarrollado por Estimprog. Motor: Phaser 3 + TypeScript + Vite. Gráficos, explosiones, escenarios y audio chiptune generados por procedimiento en tiempo de ejecución. Empaquetado Android con Capacitor.',
   moreInfoHint: 'El documento completo se abre en tu navegador.',
-  developerLink: 'https://github.io',
+  developerLink: 'https://github.com/estimprog-del',
   tapToStart: 'TOCA O PULSA ENTER',
   selectDifficulty: 'ELIGE TU NIVEL',
 } as const;
@@ -119,6 +120,7 @@ const EN: Record<I18nKey, string> = {
   bossDown: 'BOSS DOWN!',
   waveCleared: 'WAVE CLEARED',
   copyright: '© 2026 ESTIMPROG · MADE WITH PHASER 3',
+  visits: 'VISITS',
   privacySummary:
     'Iron Squadron 88 does not collect, store or share personal data. There are no accounts, ads, analytics or third-party SDKs. The game only keeps your high scores, language and sound preferences in local device storage.',
   termsSummary:
@@ -126,7 +128,7 @@ const EN: Record<I18nKey, string> = {
   creditsBody:
     'Made by Estimprog. Engine: Phaser 3 + TypeScript + Vite. Graphics, explosions, scenery and chiptune audio are generated procedurally at runtime. Android packaging by Capacitor.',
   moreInfoHint: 'The full document opens in your browser.',
-  developerLink: 'https://github.io',
+  developerLink: 'https://github.com/estimprog-del',
   tapToStart: 'TAP OR PRESS ENTER',
   selectDifficulty: 'CHOOSE YOUR LEVEL',
 };

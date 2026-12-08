@@ -34,7 +34,7 @@ Estos datos **nunca salen del dispositivo**. Se eliminan al desinstalar la app o
 Juego apto para todos los públicos. No recopila datos de menores ni de adultos. Sin chat, anuncios ni compras.
 
 ### 5. Enlaces externos
-El juego puede abrir `https://github.io` o páginas locales de información. Los sitios externos tienen sus propias políticas.
+El juego puede abrir `https://github.com/estimprog-del` o páginas locales de información. Los sitios externos tienen sus propias políticas.
 
 ### 6. Conservación y eliminación
 No se conservan datos en servidores. Para borrar los datos locales:
@@ -45,7 +45,7 @@ No se conservan datos en servidores. Para borrar los datos locales:
 Cualquier cambio se publicará en este documento dentro del juego y se actualizará la fecha.
 
 ### 8. Contacto
-Desarrollador: Estimprog · <https://github.io>
+Desarrollador: Estimprog · <https://github.com/estimprog-del>
 
 ### 9. Cumplimiento con Google Play
 - **Data Safety:** no se recopilan ni comparten datos de usuario.
@@ -78,7 +78,7 @@ This data **never leaves the device**. It is removed when the app is uninstalled
 Suitable for all ages. It collects no data from children or adults. No chat, ads or purchases.
 
 ### 5. External links
-The game may open `https://github.io` or local information pages. External sites have their own policies.
+The game may open `https://github.com/estimprog-del` or local information pages. External sites have their own policies.
 
 ### 6. Retention and deletion
 No data is kept on servers. To delete local data:
@@ -89,7 +89,7 @@ No data is kept on servers. To delete local data:
 Any change will be published in this document inside the game and the date will be updated.
 
 ### 8. Contact
-Developer: Estimprog · <https://github.io>
+Developer: Estimprog · <https://github.com/estimprog-del>
 
 ### 9. Google Play compliance
 - **Data safety:** no user data collected or shared.

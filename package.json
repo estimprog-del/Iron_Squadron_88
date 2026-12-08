@@ -3,6 +3,10 @@
   "private": true,
   "version": "1.0.0",
   "description": "Iron Squadron 88 - arcade vertical shmup built with Phaser 3, TypeScript and Vite.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/estimprog-del/Iron_Squadron_88.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

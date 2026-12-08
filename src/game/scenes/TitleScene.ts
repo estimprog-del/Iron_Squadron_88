@@ -8,6 +8,7 @@ import type { Difficulty, Lang } from '../types';
 import { OceanBackground } from '../ui/OceanBackground';
 import { PixelButton } from '../ui/PixelButton';
 import { COLORS, addPanel, arcadeText, formatScore } from '../ui/gfx';
+import { getCachedVisits, hitVisit } from '../visits';
 
 export class TitleScene extends Phaser.Scene {
   private ocean!: OceanBackground;
@@ -119,6 +120,8 @@ export class TitleScene extends Phaser.Scene {
       onClick: () => this.toggleSound(),
     });
 
+    this.buildVisitCounter();
+
     arcadeText(this, GAME_WIDTH / 2, 926, t('copyright'), {
       size: 9,
       color: '#4d7596',
@@ -173,6 +176,27 @@ export class TitleScene extends Phaser.Scene {
     const next = !loadSave().autoFire;
     persist({ autoFire: next });
     this.autoButton.setLabel(`${t('autoFire')}: ${next ? t('on') : t('off')}`);
+  }
+
+  /**
+   * Anonymous visit counter (Abacus). Shows the last known total immediately
+   * and refreshes it after the single per-session hit; stays hidden offline if
+   * no cached value exists yet.
+   */
+  private buildVisitCounter(): void {
+    const locale = getLang() === 'en' ? 'en-US' : 'es-ES';
+    const label = (value: number): string => `${t('visits')} · ${value.toLocaleString(locale)}`;
+    const cached = getCachedVisits();
+    const text = arcadeText(this, GAME_WIDTH / 2, 870, cached === null ? '' : label(cached), {
+      size: 10,
+      color: '#4d7596',
+      align: 'center',
+      stroke: 0,
+    });
+    void hitVisit().then((value) => {
+      if (value === null || !text.active) return;
+      text.setText(label(value));
+    });
   }
 
   private buildHighScores(): void {

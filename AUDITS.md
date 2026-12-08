@@ -93,7 +93,7 @@ intentional; stretching would break the arcade layout.
   floating scores, boss bar, loop cooldown arc and bomb counter were exercised.
 - Pause overlay verified (CONTINUAR / REINICIAR / SONIDO / SALIR) and resumes
   physics, tweens, animations and the scene clock.
-- Links: `https://github.io` through `openExternal` (Capacitor Browser on
+- Links: `https://github.com/estimprog-del` through `openExternal` (Capacitor Browser on
   Android, `window.open` on web); local privacy/terms pages through
   `openLocalPage`.
 - Persistence: saved high score verified in `localStorage` (`is88.save.v1`) and
