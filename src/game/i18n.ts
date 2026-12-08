@@ -55,7 +55,7 @@ const ES = {
   copyright: '© 2026 ESTIMPROG · HECHO CON PHASER 3',
   visits: 'VISITAS',
   privacySummary:
-    'Iron Squadron 88 no recopila, almacena ni comparte datos personales. No hay cuentas, anuncios, analítica ni SDK de terceros. El juego solo guarda tus récords, idioma y preferencias de sonido en el almacenamiento local del dispositivo.',
+    'Iron Squadron 88 no recopila, almacena ni comparte datos personales. No hay cuentas, anuncios ni analítica. El juego guarda tus récords, idioma y preferencias en el almacenamiento local, y al abrir el título envía una petición anónima a un contador de visitas (Abacus) sin cookies ni identificadores.',
   termsSummary:
     'Juego arcade gratuito ofrecido “tal cual”, sin garantías. Úsalo para disfrutar; no está permitido revenderlo ni redistribuir sus recursos como producto propio. Las puntuaciones guardadas pueden perderse si borras los datos del navegador o de la app.',
   creditsBody:
@@ -122,7 +122,7 @@ const EN: Record<I18nKey, string> = {
   copyright: '© 2026 ESTIMPROG · MADE WITH PHASER 3',
   visits: 'VISITS',
   privacySummary:
-    'Iron Squadron 88 does not collect, store or share personal data. There are no accounts, ads, analytics or third-party SDKs. The game only keeps your high scores, language and sound preferences in local device storage.',
+    'Iron Squadron 88 does not collect, store or share personal data. There are no accounts, ads or analytics. The game keeps your high scores, language and preferences in local storage, and when the title screen opens it sends an anonymous request to a visit counter (Abacus) with no cookies or identifiers.',
   termsSummary:
     'Free arcade game provided “as is”, without warranties. Use it for fun; reselling it or redistributing its assets as your own product is not allowed. Saved scores may be lost if browser or app data is cleared.',
   creditsBody:

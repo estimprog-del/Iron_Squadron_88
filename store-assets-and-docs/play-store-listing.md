@@ -46,7 +46,7 @@ AUTÉNTICO SABOR RECREATIVO
 - Controles táctiles con offset para que el dedo no tape tu avión,
   o teclado (flechas / WASD).
 - Español e inglés.
-- 100 % offline, sin anuncios, sin compras y sin recopilación de datos.
+- 100 % offline, sin anuncios, sin compras y sin recopilación de datos personales.
 
 INSERT COIN · PULSA START
 ```
@@ -81,7 +81,7 @@ AUTHENTIC ARCADE FEEL
 - Touch controls with an offset so your finger never covers the
   plane, or keyboard (arrows / WASD).
 - Spanish and English.
-- 100% offline, no ads, no purchases and no data collection.
+- 100% offline, no ads, no purchases and no personal data collection.
 
 INSERT COIN · PRESS START
 ```
@@ -101,7 +101,7 @@ WW2, 1942, 1943, soft bullet hell, chiptune, offline game, no ads.
 | Full description | ≤ 4000 chars | ✅ above |
 | Privacy policy URL | Required | Host `privacy-policy.html` on GitHub Pages |
 | Content rating | Questionnaire | Everyone / PEGI 7 (mild fantasy violence) |
-| Data safety form | Declare no data collected/shared | ✅ answers below |
+| Data safety form | Declare no user data collected/shared | ✅ answers below |
 | App access | No login required | ✅ no credentials needed |
 
 Suggested screenshot captions:
@@ -114,12 +114,12 @@ Suggested screenshot captions:
 
 ## 3. Data safety answers (Play Console)
 
-- Does your app collect or share any of the required user data types? **No.**
-- Is all user data encrypted in transit? **N/A** (no data leaves the device).
+- Does your app collect or share any of the required user data types? **No.** (The anonymous visit counter only increments an aggregate total; it stores nothing about the user and uses no identifiers.)
+- Is all user data encrypted in transit? **N/A** (no user data leaves the device; the counter request uses HTTPS).
 - Do you provide a way for users to request that their data is deleted? **No account / local-only data**; users clear app data or uninstall.
 - Data collected: **none**.
 - Data shared: **none**.
-- Security practices: no data collection; local preferences only.
+- Security practices: no user data collection; local preferences only; anonymous aggregate visit count.
 - Ads: **No ads**.
 - Content rating questionnaire: no violence against humans, no blood, no
   gambling, no user-generated content, no data sharing; mild arcade

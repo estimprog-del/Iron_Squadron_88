@@ -12,7 +12,7 @@ with **Capacitor** and deployable as a **PWA** on GitHub Pages.
 - **Developer:** Estimprog · <https://github.com/estimprog-del>
 - **Platforms:** Web (desktop/mobile), Android (Capacitor)
 - **Languages:** Español (default) / English
-- **Price:** Free · no ads · no in-app purchases · no data collection
+- **Price:** Free · no ads · no in-app purchases · no personal data collection
 
 ---
 
@@ -40,6 +40,9 @@ npm run icons
 
 Requirements: Android Studio, Android SDK, **JDK 21** (Capacitor 9 compiles with
 Java 21; Android Studio's bundled JBR works), npm.
+
+The native `android/` project is generated locally with `npx cap add android` and
+is intentionally not committed to this repository.
 
 ```powershell
 npm run build
@@ -141,8 +144,12 @@ Key decisions:
 
 `vite.config.ts` uses `base: './'`, so `dist/` works at any sub-path. The build
 ships `manifest.webmanifest`, a runtime-caching service worker (`sw.js`) and all
-icons. Deploy `dist/` to GitHub Pages (or any static host) and install it from the
-browser. Offline play works after the first visit.
+icons. Install it from the browser once deployed. Offline play works after the
+first visit.
+
+Pushing to `main` builds and deploys `dist/` to GitHub Pages via
+`.github/workflows/deploy-pages.yml`. Enable Pages → Source: **GitHub Actions**
+once in the repository settings.
 
 ## Privacy & legal
 
@@ -153,7 +160,8 @@ browser. Offline play works after the first visit.
 - [Audit log](./AUDITS.md)
 
 The game stores only high scores and settings in local storage. No analytics, no
-ads, no third-party tracking.
+ads, no tracking. The title screen increments an anonymous visit counter
+(Abacus) that uses no cookies or identifiers and fails silently offline.
 
 ## Credits
 
