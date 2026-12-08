@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#050b14" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Iron Squadron 88" />
+    <meta
+      name="description"
+      content="Iron Squadron 88: retro vertical arcade air combat over the Pacific. Phaser 3 pixel-art shooter in Spanish and English."
+    />
+    <meta property="og:title" content="Iron Squadron 88" />
+    <meta
+      property="og:description"
+      content="Retro vertical arcade air combat over the Pacific. Pixel art, chiptune audio, bosses every 3 waves."
+    />
+    <title>Iron Squadron 88</title>
+    <link rel="icon" href="./icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+  </head>
+  <body>
+    <div id="cabinet-shell">
+      <header class="cabinet-marquee" aria-hidden="true">
+        <span class="marquee-kicker">ESTIMPROG PRESENTS · 1988</span>
+        <span class="marquee-title">IRON SQUADRON <b>88</b></span>
+      </header>
+      <div class="cabinet-screen">
+        <div class="screen-bezel">
+          <div id="game"></div>
+        </div>
+      </div>
+      <footer class="cabinet-controls" aria-hidden="true">
+        <div class="ctrl-side">
+          <span class="stick"></span>
+          <span class="ctrl-label">MOVE</span>
+        </div>
+        <div class="ctrl-mid">
+          <span class="led"></span> 60 FPS · PIXEL PERFECT
+        </div>
+        <div class="ctrl-side right">
+          <span class="arcade-btn red"></span>
+          <span class="arcade-btn amber"></span>
+          <span class="ctrl-label">FIRE · LOOP</span>
+        </div>
+      </footer>
+    </div>
+
+    <div id="boot-splash" aria-hidden="true">
+      <div class="boot-inner">
+        <div class="boot-title">IRON SQUADRON <span>88</span></div>
+        <div class="boot-bar"><i></i></div>
+        <div class="boot-hint">CARGANDO / LOADING…</div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
